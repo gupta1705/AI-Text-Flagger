@@ -216,8 +216,7 @@ the human answers, so the detectors may partly rely on it.
 
 ## Project
 
-CSET312 AI/ML mini-project, School of Computer Science Engineering and Technology, Bennett University
-(Dec 2026). Team: Vartika Manish and Vedansh Gupta. Mentor: Himanshu Sharma.
+Built by Vedansh Gupta (Dec 2026).
 
 Base paper: X. Liu, Y. Li and K. Li, "Enhancing the Robustness of AI-Generated Text Detectors:
 A Survey", *Mathematics* 13(13), 2145, 2025. doi:10.3390/math13132145

@@ -2,6 +2,7 @@
 
 <!-- header:recruiter -->
 [![CI](https://github.com/gupta1705/AI-Text-Flagger/actions/workflows/ci.yml/badge.svg)](https://github.com/gupta1705/AI-Text-Flagger/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Transformers](https://img.shields.io/badge/%F0%9F%A4%97%20Transformers-FFD21E)
@@ -20,13 +21,6 @@ Following the robustness survey it is based on, every detector is re-tested on t
 of the test set and the accuracy under attack is reported next to the clean accuracy. A local
 Gradio web app combines one detector of each kind and shows a probability, whether the detectors
 agree and the known limitations, rather than a bare verdict.
-
-## Team and course
-
-- **Course:** CSET312 AI/ML mini-project, School of Computer Science Engineering and Technology,
-  Bennett University, Greater Noida (December 2026)
-- **Team:** Vartika Manish, Vedansh Gupta
-- **Mentor:** Himanshu Sharma
 
 ## Base paper
 
